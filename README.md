@@ -12,3 +12,7 @@ Builds on top of [blender-mcp-mac-setup](../blender-mcp-mac-setup) (host setup) 
 ## Status
 
 Planning. Run `/ultraplan` from this directory to start.
+
+Before planning, read [`docs/consolidation-plan.md`](docs/consolidation-plan.md):
+four repos currently share the "Claude drives Blender" job and the `addon.py`
+in this repo is the newest of three diverged copies.
